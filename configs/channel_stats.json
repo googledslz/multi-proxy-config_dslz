@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T20:14:14.053970+00:00",
+  "timestamp": "2026-12-03T21:43:06.075643+00:00",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_configs_pool",
@@ -31,11 +31,11 @@
         "total_configs": 200,
         "valid_configs": 31,
         "unique_configs": 31,
-        "avg_response_time": 0.39,
+        "avg_response_time": 0.24,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 78.29,
-        "last_success": "2026-12-03T20:13:55.309413+00:00",
+        "overall_score": 78.51,
+        "last_success": "2026-12-03T21:42:47.983333+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
