@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T09:56:41.859038+00:00",
+  "timestamp": "2026-12-16T14:44:37.217077+00:00",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_configs_pool",
@@ -8,11 +8,11 @@
         "total_configs": 3,
         "valid_configs": 3,
         "unique_configs": 3,
-        "avg_response_time": 0.4,
+        "avg_response_time": 0.62,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 99.4,
-        "last_success": "2026-12-16T09:56:20.359143+00:00",
+        "overall_score": 99.08,
+        "last_success": "2026-12-16T14:44:13.348554+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
@@ -29,20 +29,20 @@
       "enabled": true,
       "metrics": {
         "total_configs": 200,
-        "valid_configs": 28,
-        "unique_configs": 28,
-        "avg_response_time": 0.61,
+        "valid_configs": 42,
+        "unique_configs": 42,
+        "avg_response_time": 0.45,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 77.59,
-        "last_success": "2026-12-16T09:56:23.004458+00:00",
+        "overall_score": 79.58,
+        "last_success": "2026-12-16T14:44:15.834759+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
           "vless://": 0,
-          "vmess://": 23,
+          "vmess://": 33,
           "ss://": 0,
-          "trojan://": 5,
+          "trojan://": 9,
           "tuic://": 0
         }
       }
