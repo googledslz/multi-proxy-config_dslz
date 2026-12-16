@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T06:45:28.055140+00:00",
+  "timestamp": "2026-12-16T08:57:48.580720+00:00",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_configs_pool",
@@ -8,11 +8,11 @@
         "total_configs": 3,
         "valid_configs": 3,
         "unique_configs": 3,
-        "avg_response_time": 0.29,
+        "avg_response_time": 0.58,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 99.57,
-        "last_success": "2026-12-16T06:45:07.568408+00:00",
+        "overall_score": 99.13,
+        "last_success": "2026-12-16T08:57:26.596009+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
@@ -29,20 +29,20 @@
       "enabled": true,
       "metrics": {
         "total_configs": 200,
-        "valid_configs": 30,
-        "unique_configs": 30,
-        "avg_response_time": 0.27,
+        "valid_configs": 28,
+        "unique_configs": 28,
+        "avg_response_time": 0.37,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 78.34,
-        "last_success": "2026-12-16T06:45:09.877584+00:00",
+        "overall_score": 77.95,
+        "last_success": "2026-12-16T08:57:29.015094+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
           "vless://": 0,
-          "vmess://": 21,
+          "vmess://": 23,
           "ss://": 0,
-          "trojan://": 9,
+          "trojan://": 5,
           "tuic://": 0
         }
       }
@@ -120,7 +120,7 @@
       "url": "https://t.me/s/DirectVPN",
       "enabled": false,
       "metrics": {
-        "total_configs": 8,
+        "total_configs": 9,
         "valid_configs": 0,
         "unique_configs": 0,
         "avg_response_time": 0,
