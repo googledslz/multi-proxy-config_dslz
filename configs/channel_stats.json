@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T00:50:31.001328+00:00",
+  "timestamp": "2027-01-01T03:03:12.094283+00:00",
   "channels": [
     {
       "url": "https://t.me/s/v2ray_configs_pool",
@@ -29,20 +29,20 @@
       "enabled": true,
       "metrics": {
         "total_configs": 200,
-        "valid_configs": 86,
-        "unique_configs": 86,
-        "avg_response_time": 0.36,
+        "valid_configs": 77,
+        "unique_configs": 77,
+        "avg_response_time": 0.3,
         "success_count": 1,
         "fail_count": 0,
-        "overall_score": 85.21,
-        "last_success": "2027-01-01T00:50:12.374800+00:00",
+        "overall_score": 84.18,
+        "last_success": "2027-01-01T03:02:53.727591+00:00",
         "protocol_counts": {
           "wireguard://": 0,
           "hysteria2://": 0,
           "vless://": 0,
-          "vmess://": 84,
+          "vmess://": 74,
           "ss://": 0,
-          "trojan://": 2,
+          "trojan://": 3,
           "tuic://": 0
         }
       }
